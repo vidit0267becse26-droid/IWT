@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MediCare+ Health Library: easy guides on common health conditions such as diabetes, hypertension, asthma, fever and more, with prevention tips and FAQs.">
+  <title>Health Library | MediCare+</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">Medi<span>Care+</span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label"><span></span></label>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="doctors.html">Doctors</a></li>
+          <li><a href="services.html">Medical Services</a></li>
+          <li><a class="active" href="health-library.html">Health Library</a></li>
+          <li><a href="appointment.html">Appointment</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-banner">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> / Health Library</p>
+        <h1>Health Library</h1>
+        <p>Simple, reliable information about common health conditions and healthy living.</p>
+      </div>
+    </section>
+
+    <!-- Condition articles -->
+    <section>
+      <div class="container">
+        <div class="section-title"><h2>Common Health Conditions</h2><p>Learn the basics: symptoms, prevention and when to see a doctor.</p></div>
+        <div class="grid">
+          <article class="card">
+            <span class="tag">Lifestyle</span>
+            <h3>Diabetes</h3>
+            <p>A long-term condition where blood sugar levels stay too high. Regular testing, a balanced diet and exercise help keep it under control.</p>
+            <a class="read-more" href="diabetes.html">Read more</a>
+          </article>
+          <article class="card">
+            <span class="tag">Heart</span>
+            <h3>Hypertension</h3>
+            <p>High blood pressure often has no symptoms. Reduce salt, stay active and get your blood pressure checked regularly.</p>
+            <a class="read-more" href="hypertension.html">Read more</a>
+          </article>
+          <article class="card">
+            <span class="tag">Respiratory</span>
+            <h3>Asthma</h3>
+            <p>Causes wheezing and breathlessness. Avoid triggers like dust and smoke, and keep prescribed inhalers handy.</p>
+            <a class="read-more" href="asthma.html">Read more</a>
+          </article>
+          <article class="card">
+            <span class="tag">Infection</span>
+            <h3>Seasonal Flu &amp; Fever</h3>
+            <p>Rest, fluids and hygiene help recovery. Consult a doctor if fever lasts more than three days.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Mental Health</span>
+            <h3>Stress &amp; Anxiety</h3>
+            <p>Regular sleep, exercise, breaks and talking to someone you trust can reduce everyday stress.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Nutrition</span>
+            <h3>Healthy Eating</h3>
+            <p>Fill half your plate with vegetables and fruits, choose whole grains and limit sugary and fried foods.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Symptom guide: list types -->
+    <section class="bg-white">
+      <div class="container split">
+        <div>
+          <h2>When to Seek Immediate Help</h2>
+          <ul class="check-list">
+            <li>Chest pain or pressure lasting more than a few minutes</li>
+            <li>Difficulty breathing or sudden shortness of breath</li>
+            <li>Sudden weakness, slurred speech or facial drooping</li>
+            <li>Severe bleeding or serious injury</li>
+            <li>Loss of consciousness or seizures</li>
+          </ul>
+          <div class="alert"><strong>Emergency?</strong> Call <strong>108</strong> or our 24/7 helpline <strong>+91 98765 43210</strong> immediately.</div>
+        </div>
+        <div>
+          <h2>Basic First-Aid Steps</h2>
+          <ol style="list-style: decimal; padding-left: 1.3rem;">
+            <li>Check that the area is safe for you and the patient.</li>
+            <li>Call for emergency medical help.</li>
+            <li>Control bleeding with firm, clean pressure.</li>
+            <li>Keep the person calm, warm and still.</li>
+            <li>Do not give food or drink to an unconscious person.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Multimedia -->
+    <section>
+      <div class="container">
+        <div class="section-title"><h2>Watch &amp; Listen</h2><p>Audio and video resources for healthy living.</p></div>
+        <div class="grid grid-2">
+          <div class="media-box">
+            <h3>Video: Daily Stretching Routine</h3>
+            <!-- Add your own file to a "media" folder, e.g. media/stretching.mp4 -->
+            <video controls preload="metadata" width="560">
+              <source src="media/stretching.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+            <p>A 5-minute routine to relax muscles and improve flexibility.</p>
+          </div>
+          <div class="media-box">
+            <h3>Audio: Guided Breathing Exercise</h3>
+            <!-- Add your own file to a "media" folder, e.g. media/breathing.mp3 -->
+            <audio controls preload="none">
+              <source src="media/breathing.mp3" type="audio/mpeg">
+              Your browser does not support the audio element.
+            </audio>
+            <p>Follow along to calm your mind and reduce stress in a few minutes.</p>
+            <blockquote>
+              <p>Health is a state of complete physical, mental and social well-being.</p>
+              <footer>— Widely cited definition of health</footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ accordion -->
+    <section class="bg-white">
+      <div class="container" style="max-width:820px">
+        <div class="section-title"><h2>Frequently Asked Questions</h2></div>
+        <details open>
+          <summary>How often should I have a general health check-up?</summary>
+          <p>Most healthy adults benefit from a check-up once a year. People with chronic conditions or a family history of disease may need more frequent visits.</p>
+        </details>
+        <details>
+          <summary>How much water should I drink daily?</summary>
+          <p>Around 2–3 litres for most adults, depending on weather, activity level and health conditions.</p>
+        </details>
+        <details>
+          <summary>What are simple ways to prevent common infections?</summary>
+          <ul>
+            <li>Wash hands regularly with soap and water</li>
+            <li>Stay up to date with vaccinations</li>
+            <li>Cover your mouth when coughing or sneezing</li>
+            <li>Avoid close contact when you are unwell</li>
+          </ul>
+        </details>
+        <details>
+          <summary>Can I get online guidance instead of visiting the hospital?</summary>
+          <p>This portal offers general information only. For diagnosis or treatment, please <a href="appointment.html">book an appointment</a> with a doctor.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h3>MediCare+</h3><p>A smart healthcare information and patient support portal, making quality healthcare information accessible to everyone.</p></div>
+      <div><h3>Quick Links</h3><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="doctors.html">Doctors</a></li><li><a href="services.html">Medical Services</a></li></ul></div>
+      <div><h3>Resources</h3><ul><li><a href="health-packages.html">Health Packages</a></li><li><a href="facilities.html">Facilities</a></li><li><a href="faq.html">FAQ</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="sitemap.html">Sitemap</a></li><li><a href="health-library.html">Health Library</a></li><li><a href="appointment.html">Book Appointment</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+      <div><h3>Contact</h3><address>123 Wellness Avenue,<br>Healthcare City – 000000<br>📞 +91 98765 43210<br>✉️ support@medicareplus.example</address></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 MediCare+. Academic project for Internet &amp; Web Technologies. Information is for educational purposes only and is not a substitute for professional medical advice.</p></div>
+  </footer>
+</body>
+</html>
