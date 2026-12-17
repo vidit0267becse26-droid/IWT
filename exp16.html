@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pseudo Selectors</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; }
+h1::before { content: "★ "; color: orange; }
+h1::after { content: " ★"; color: orange; }
+a::after { content: " ↗"; }
+a:hover { color: red; }
+li:nth-child(odd) { background: #e0f2fe; }
+li:first-child { font-weight: bold; }
+</style>
+</head>
+<body>
+<h1>My Subjects</h1>
+<ul>
+<li>Web Technologies</li>
+<li>C Programming</li>
+<li>Fundamentals of CS</li>
+<li>Mathematics</li>
+</ul>
+<a href="https://www.google.com">Search more</a>
+</body>
+</html>

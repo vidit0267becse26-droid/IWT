@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animations</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; }
+body { text-align: center; }
+h1 { animation: slide 1s ease-out; }
+@keyframes slide { from { transform: translateX(-100%); } to { transform: translateX(0); } }
+.card { display: inline-block; width: 200px; padding: 20px; margin: 10px; background: #ede9fe; transition: transform 0.3s; }
+.card:hover { transform: translateY(-10px) scale(1.05); }
+button { padding: 10px 24px; transition: background 0.3s; }
+button:hover { background: #7c3aed; color: white; }
+</style>
+</head>
+<body>
+<h1>Animated Page</h1>
+<div class="card"><h3>Learn</h3><p>Hover over me.</p></div>
+<div class="card"><h3>Build</h3><p>I move up too.</p></div>
+<br><button>Get Started</button>
+</body>
+</html>
